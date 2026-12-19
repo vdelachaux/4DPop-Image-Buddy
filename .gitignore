@@ -70,3 +70,6 @@ DEV/
 # Added by user
 #--------------------------------
 /Components
+/Settings
+buildApp.xml
+/Preferences/
